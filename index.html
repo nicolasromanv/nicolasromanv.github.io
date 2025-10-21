@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicolás Román Vallejo - Developer Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100 text-gray-900">
+  
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+          Nicolás Román Vallejo
+        </h1>
+        <div class="flex items-center gap-6">
+          <a href="#about" class="nav-link hover:text-blue-600 transition-colors">
+            <span data-lang="en">About</span>
+            <span data-lang="es" class="hidden">Sobre mí</span>
+          </a>
+          <a href="#projects" class="nav-link hover:text-blue-600 transition-colors">
+            <span data-lang="en">Projects</span>
+            <span data-lang="es" class="hidden">Proyectos</span>
+          </a>
+          <a href="#skills" class="nav-link hover:text-blue-600 transition-colors">
+            <span data-lang="en">Skills</span>
+            <span data-lang="es" class="hidden">Habilidades</span>
+          </a>
+          <a href="#contact" class="nav-link hover:text-blue-600 transition-colors">
+            <span data-lang="en">Contact</span>
+            <span data-lang="es" class="hidden">Contacto</span>
+          </a>
+          
+          <button id="langToggle" class="px-4 py-2 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold hover:shadow-lg transition-all">
+            <span id="currentLang">ES</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center px-6 pt-20">
+    <div class="max-w-4xl text-center fade-in">
+      <div class="mb-8">
+        <div class="w-32 h-32 mx-auto rounded-full bg-gradient-to-r from-blue-600 to-purple-600 p-1">
+          <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-5xl">
+            👨‍💻
+          </div>
+        </div>
+      </div>
+      
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+        <span data-lang="en">Hi, I'm Nicolás Román</span>
+        <span data-lang="es" class="hidden">Hola, Nicolás Román</span>
+      </h1>
+      
+      <p class="text-xl md:text-2xl text-gray-600 mb-8">
+        <span data-lang="en">Full Stack Developer | Problem Solver </span>
+        <span data-lang="es" class="hidden">Desarrollador Full Stack | Solucionador de Problemas </span>
+      </p>
+      
+      <div class="flex gap-4 justify-center">
+        <a href="#contact" class="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-xl transition-all transform hover:scale-105">
+          <span data-lang="en">Get in Touch</span>
+          <span data-lang="es" class="hidden">Contáctame</span>
+        </a>
+        <a href="#projects" class="px-8 py-3 border-2 border-blue-600 text-blue-600 rounded-full font-semibold hover:bg-blue-50 transition-all">
+          <span data-lang="en">View Work</span>
+          <span data-lang="es" class="hidden">Ver Proyectos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-white section-animate">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-8 text-center">
+        <span data-lang="en">About Me</span>
+        <span data-lang="es" class="hidden">Sobre Mí</span>
+      </h2>
+      
+      <div class="text-lg text-gray-700 space-y-4">
+        <p data-lang="en">
+          I'm a dedicated software developer focused on delivering reliable, well-structured solutions on time. 
+          I approach each project with professionalism and attention to detail, aiming to make things work efficiently and correctly.
+        </p>
+        <p data-lang="es" class="hidden">
+          Soy un desarrollador de software dedicado, enfocado en ofrecer soluciones confiables y bien estructuradas a tiempo. 
+          Abordo cada proyecto con profesionalismo y atención al detalle, buscando que todo funcione de forma eficiente y correcta.
+        </p>
+
+        <p data-lang="en">
+          Outside of work, I value balance — spending time on personal interests like working out, gaming, and other activities that keep me motivated and clear-headed.
+        </p>
+        <p data-lang="es" class="hidden">
+          Fuera del trabajo, valoro el equilibrio: dedico tiempo a mis intereses personales como entrenar, jugar videojuegos y otras actividades que me mantienen motivado y con la mente despejada.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 section-animate">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center">
+        <span data-lang="en">Featured Projects</span>
+        <span data-lang="es" class="hidden">Proyectos Destacados</span>
+      </h2>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsContainer">
+        <!-- Projects will be loaded here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6 bg-white section-animate">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center">
+        <span data-lang="en">Skills & Technologies</span>
+        <span data-lang="es" class="hidden">Habilidades y Tecnologías</span>
+      </h2>
+      
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="skillsContainer">
+        <!-- Skills will be loaded here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 section-animate">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-8">
+        <span data-lang="en">Let's Connect</span>
+        <span data-lang="es" class="hidden">Conectemos</span>
+      </h2>
+      
+      <p class="text-xl text-gray-600 mb-8">
+        <span data-lang="en">I'm always open to new opportunities and collaborations</span>
+        <span data-lang="es" class="hidden">Siempre estoy abierto a nuevas oportunidades y colaboraciones</span>
+      </p>
+      
+      <div class="flex gap-6 justify-center flex-wrap">
+        <a href="https://github.com/nicolasromanv" target="_blank" class="px-6 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-all transform hover:scale-105">
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/nicolasalonsoromanv" target="_blank" class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-all transform hover:scale-105">
+          LinkedIn
+        </a>
+        <a href="mailto:test.test@test.com" class="px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-all transform hover:scale-105">
+          Email
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p>
+      <span data-lang="en">© 2025 Nicolás Román Vallejo. Built with passion and Tailwind CSS.</span>
+      <span data-lang="es" class="hidden">© 2025 Nicolás Román Vallejo. Construido con pasión y Tailwind CSS.</span>
+    </p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
